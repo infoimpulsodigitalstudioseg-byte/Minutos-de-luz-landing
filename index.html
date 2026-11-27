@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minutos de Luz 2027: meditaciones para cada día del año</title>
+<meta name="description" content="365 lecturas breves con reflexión y cita bíblica, más audios de 3 minutos. Descarga inmediata y 30 días de garantía.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#fbf5e6;--surface:#fffaf0;--card:#ffffff;--ink:#1b2a41;--muted:#566176;--head:#7a1f2d;--line:#e3d6b5;--gold:#e2b84a;--gold-ink:#1d1503;--accent:#7a1f2d;
+--hero-bg:#0e2848;--hero-bg2:#1d5f7a;--hero-ink:#fdf3d8;--hero-muted:#c9d6e2;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1a2e;--surface:#10233b;--card:#142a47;--ink:#f6edd6;--muted:#aebbcc;--head:#f0cf7a;--line:#28435f;--accent:#f0cf7a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1a2e;--surface:#10233b;--card:#142a47;--ink:#f6edd6;--muted:#aebbcc;--head:#f0cf7a;--line:#28435f;--accent:#f0cf7a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+img,video{max-width:100%;display:block}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:700;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,5.2vw,44px);color:var(--head);margin-bottom:18px}
+h3{font-size:24px;color:var(--head);margin-bottom:6px}
+p{margin:0 0 14px}
+.wrap{max-width:1040px;margin:0 auto;padding:60px 20px}
+.narrow{max-width:700px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.topbar{background:#0a1d36;color:var(--hero-ink);text-align:center;font-size:14.5px;padding:9px 14px}
+.topbar b{color:var(--gold)}
+.topbar{position:sticky;top:0;z-index:30}
+.tb-cd{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:800}
+.tb-cd b{font-size:16px}
+.tb-after{color:var(--hero-muted)}
+.tb-br{display:none}
+@media(max-width:720px){.tb-br{display:inline}.topbar{font-size:13.5px;line-height:1.45}}
+
+.hero{background:linear-gradient(180deg,var(--hero-bg),var(--hero-bg2) 160%);color:var(--hero-ink)}
+.hero .wrap{display:grid;gap:34px;padding-top:44px;padding-bottom:54px;align-items:center}
+.hero h1{font-size:clamp(38px,7.4vw,66px);color:#fff7e0}
+.hero .sub{font-size:19px;color:var(--hero-muted);margin:18px 0 24px;max-width:34em}
+.vid{border:2px solid var(--gold);border-radius:6px;overflow:hidden;background:#000;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.vid video{width:100%;aspect-ratio:16/9;object-fit:cover}
+.btn{display:inline-block;background:var(--gold);color:var(--gold-ink);font:800 18px/1.2 "Nunito Sans",system-ui,sans-serif;text-decoration:none;padding:17px 26px;border-radius:5px;text-align:center}
+.btn:hover{background:#f0c75a}
+.btn.block{display:block}
+.fine{font-size:14.5px;color:var(--hero-muted);margin-top:12px}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1fr 1.1fr;gap:56px}}
+
+section.alt{background:var(--surface);border-block:1px solid var(--line)}
+.quotes{display:grid;gap:14px;margin:26px 0}
+.quotes blockquote{margin:0;padding:14px 18px;border-left:4px solid var(--gold);background:var(--card);font:italic 500 23px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--ink)}
+
+.look{display:grid;gap:30px;align-items:center}
+.look .imgs{display:flex;gap:16px;justify-content:center;align-items:flex-start}
+.look .imgs img{border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.18);border-radius:3px}
+.look .imgs .c{width:42%}.look .imgs .p{width:50%;margin-top:28px}
+.ticks{list-style:none;padding:0;margin:18px 0 0}
+.ticks li{padding:9px 0 9px 30px;position:relative;border-top:1px solid var(--line)}
+.ticks li::before{content:"";position:absolute;left:4px;top:19px;width:11px;height:6px;border-left:3px solid var(--accent);border-bottom:3px solid var(--accent);transform:rotate(-45deg)}
+@media(min-width:900px){.look{grid-template-columns:1fr 1fr;gap:56px}}
+
+.bonus{display:grid;gap:16px;margin-top:26px}
+.bonus article{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px}
+.bonus .val{font-weight:800;color:var(--accent);font-size:15px}
+.bonus p{margin:0 0 8px;color:var(--muted)}
+.bonus p b{color:var(--ink)}
+@media(min-width:900px){.bonus{grid-template-columns:repeat(3,1fr)}}
+
+.offer{background:linear-gradient(180deg,var(--hero-bg),#0a1d36);color:var(--hero-ink)}
+.offer h2{color:#fff7e0}
+.stack{max-width:560px;margin:24px auto 0;background:rgba(255,255,255,.06);border:1px solid rgba(226,184,74,.55);border-radius:6px;padding:26px 22px;text-align:left}
+.stack .row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.stack .row span:last-child{white-space:nowrap}
+.stack .tot{font-weight:800;border-bottom:0;padding-top:14px}
+.stack .tot s{color:var(--hero-muted)}
+.price{text-align:center;margin:18px 0 6px}
+.price .now{font:700 clamp(54px,12vw,84px)/1 "Cormorant Garamond",Georgia,serif;color:var(--gold)}
+.price .per{color:var(--hero-muted);font-size:15.5px}
+.cd{display:flex;gap:10px;justify-content:center;margin:22px 0 4px;font-variant-numeric:tabular-nums}
+.cd div{min-width:64px;padding:8px 6px;border:1px solid rgba(226,184,74,.55);border-radius:5px;text-align:center}
+.cd b{display:block;font:700 30px/1 "Cormorant Garamond",Georgia,serif;color:#fff7e0}
+.cd small{font-size:12.5px;color:var(--hero-muted)}
+.cmp{list-style:none;padding:0;margin:26px auto 0;max-width:560px;color:var(--hero-muted);text-align:left}
+.cmp li{padding:6px 0}
+.center{text-align:center}
+
+.two{display:grid;gap:18px;margin-top:20px}
+.two div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px}
+.two ul{margin:8px 0 0;padding-left:20px;color:var(--muted)}
+.two li{margin-bottom:6px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+
+.guar{display:grid;gap:10px;padding:26px;border:2px solid var(--gold);border-radius:6px;background:var(--card)}
+
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 36px 18px 0;font-weight:800;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:14px;font-size:26px;color:var(--accent)}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--muted);padding-right:30px}
+
+footer{padding:30px 20px 100px;text-align:center;color:var(--muted);font-size:14px}
+footer p{max-width:640px;margin:0 auto 10px}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;align-items:center;justify-content:space-between;gap:12px;background:#0a1d36;color:var(--hero-ink);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid rgba(226,184,74,.6)}
+.sticky .btn{padding:12px 18px;font-size:16px}
+.sticky span{font-size:14px;line-height:1.25}
+.sticky b{color:var(--gold);font-size:18px}
+@media(max-width:720px){.sticky{display:flex}}
+.price .cur{font-size:.38em;letter-spacing:.04em;color:var(--hero-muted)}
+.price .intl{font-size:19px;color:#fff7e0;margin:8px 0 4px}
+.price .intl b{color:var(--gold)}
+.wa-line{margin:14px 0 0;color:var(--hero-muted);font-size:15.5px}
+.wa-line a{color:var(--gold);font-weight:800}
+.wa{position:fixed;right:18px;bottom:18px;z-index:25;display:flex;align-items:center;gap:8px;background:#1f9d55;color:#fff;text-decoration:none;font:800 15px/1 "Nunito Sans",system-ui,sans-serif;padding:12px 16px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.wa:hover{background:#178a49}
+@media(max-width:720px){.wa{bottom:calc(78px + env(safe-area-inset-bottom,0px));right:12px;padding:12px}.wa span{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2589364071550651');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2589364071550651&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+</head>
+<body>
+
+<div class="topbar"><span id="tb-msg">El precio de lanzamiento termina en</span> <span class="tb-cd" id="tb-cd"><b id="tb-d">--</b>d <b id="tb-h">--</b>h <b id="tb-m">--</b>m <b id="tb-s">--</b>s</span><br class="tb-br"> <span class="tb-after">Después del 31 de diciembre sube a $17.997 ARS · US$ 17,90.</span></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Un minuto para Dios. Un minuto para vos. Todos los días de 2027.</h1>
+      <p class="sub">365 lecturas breves, con una reflexión y una cita bíblica para cada día, más audios de 3 minutos para aquietar la cabeza. Para empezar o cerrar el día en calma, sin necesitar una hora libre.</p>
+      <a class="btn" data-buy href="https://pay.hotmart.com/L108689367T" target="_blank" rel="noopener">Quiero mis Minutos de Luz por $12.997</a>
+      <p class="fine">Internacional: US$ 9 · Descarga inmediata al email · PDF y EPUB · 30 días de garantía</p>
+    </div>
+    <div class="vid">
+      <video autoplay muted loop playsinline controls preload="metadata" poster="assets/video-poster.jpg" aria-label="Video de presentación de Minutos de Luz">
+        <source src="assets/video-presentacion.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+   
+</header>
+
+<section>
+  <div class="wrap narrow">
+    <h2>Si alguna vez pensaste algo de esto, este libro es para vos</h2>
+    <div class="quotes">
+      <blockquote>“Me acuesto y la cabeza me va a mil, no puedo apagarla.”</blockquote>
+      <blockquote>“Entre el laburo, la casa y los chicos, no tengo ni diez minutos para mí.”</blockquote>
+      <blockquote>“Empiezo devocionales con ganas y a la semana los dejo.”</blockquote>
+      <blockquote>“Quiero acercarme más a Dios, pero no sé por dónde empezar.”</blockquote>
+    </div>
+    <p>Minutos de Luz está hecho para eso: una página por día, lectura corta y ningún atraso que recuperar. Si te salteás un día, abrís el de hoy y seguís.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap look">
+    <div class="imgs">
+      <img class="c" loading="lazy" src="assets/portada.jpg" alt="Portada de Minutos de Luz 2027">
+      <img class="p" loading="lazy" src="assets/pagina-muestra.jpg" alt="Página de muestra del 1 de enero con reflexión y cita bíblica">
+    </div>
+    <div>
+      <h2>Así es una página de Minutos de Luz</h2>
+      <p>Cada día tiene su fecha, una frase para llevarte puesta, una historia o reflexión breve, una pregunta para tu corazón y una cita de la Palabra. Se lee en pocos minutos, con el café o antes de dormir.</p>
+      <ul class="ticks">
+        <li>365 lecturas, una para cada día del año</li>
+        <li>PDF pensado para leer cómodo en el celular, y EPUB</li>
+        <li>Letra clara y páginas que no cansan la vista</li>
+        <li>Sin planes largos ni tareas: abrís, leés, rezás</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Y además te llevás 3 bonos</h2>
+    <p>Pensados para los tres momentos en los que más cuesta sostener el hábito.</p>
+    <div class="bonus">
+      <article>
+        <h3>Audios: 3 minutos para aquietar la mente</h3>
+        <p class="val">Valor $14.900</p>
+        <p><b>Qué es:</b> 5 audios de 3 minutos para la mañana, la noche, cuando la cabeza no para, cuando preocupa la plata y para agradecer.</p>
+        <p><b>Resuelve:</b> “me acuesto y no puedo apagar la cabeza”.</p>
+      </article>
+      <article>
+        <h3>Índice “¿Cómo me siento hoy?”</h3>
+        <p class="val">Valor $9.900</p>
+        <p><b>Qué es:</b> 12 emociones (ansiedad, enojo, tristeza, miedo, cansancio…), cada una con 5 páginas del libro recomendadas y una práctica de 60 segundos.</p>
+        <p><b>Resuelve:</b> saber qué leer cuando lo necesitás ya mismo.</p>
+      </article>
+      <article>
+        <h3>Plan “Retomá sin culpa” y calendario</h3>
+        <p class="val">Valor $7.900</p>
+        <p><b>Qué es:</b> 12 calendarios imprimibles para tildar cada día y un plan de una página para volver cuando te saltaste varios.</p>
+        <p><b>Resuelve:</b> “empiezo con ganas y a la semana lo dejo”.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="offer" id="oferta">
+  <div class="wrap center">
+    <h2>Todo esto, por menos de $36 por día</h2>
+    <div class="stack">
+      <div class="row"><span>Libro Minutos de Luz 2027 (365 lecturas)</span><span>$24.900</span></div>
+      <div class="row"><span>Bono 1: Audios de 3 minutos</span><span>$14.900</span></div>
+      <div class="row"><span>Bono 2: Índice “¿Cómo me siento hoy?”</span><span>$9.900</span></div>
+      <div class="row"><span>Bono 3: Plan “Retomá sin culpa”</span><span>$7.900</span></div>
+      <div class="row tot"><span>Valor total</span><span><s>$57.600</s></span></div>
+    </div>
+    <div class="price">
+      <div class="now">$12.997 <span class="cur">ARS</span></div>
+      <div class="intl">Internacional: <b>US$ 9</b></div>
+      <div class="per">Pago único. Sin suscripción. Después del 31/12 pasa a $17.997 ARS · US$ 17,90.</div>
+    </div>
+    <div class="cd" id="cd" aria-live="off">
+      <div><b id="d">--</b><small>días</small></div>
+      <div><b id="h">--</b><small>horas</small></div>
+      <div><b id="m">--</b><small>min</small></div>
+      <div><b id="s">--</b><small>seg</small></div>
+    </div>
+    <p class="per" style="color:var(--hero-muted);margin-bottom:22px">para aprovechar el precio de lanzamiento</p>
+    <a class="btn" data-buy href="https://pay.hotmart.com/L108689367T" target="_blank" rel="noopener">Quiero mis Minutos de Luz por $12.997</a>
+    <p class="wa-line">¿Preferís consultar antes? <a href="https://wa.me/5492983527029?text=Hola%21%20Quiero%20info%20sobre%20Minutos%20de%20Luz%202027" target="_blank" rel="noopener">Escribinos por WhatsApp</a></p>
+    <ul class="cmp">
+      <li>Por día, cuesta mucho menos que un café con medialunas, y te acompaña los 365 días.</li>
+      <li>Son menos de $36 por día: menos que una gaseosa chica.</li>
+      <li>Un libro 365 de editorial extranjera sale entre US$ 8 y US$ 18, y no trae audios ni plan para retomar.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>¿Es para vos?</h2>
+    <div class="two">
+      <div>
+        <h3>Es para vos si…</h3>
+        <ul>
+          <li>Querés un momento diario con Dios, aunque sean pocos minutos.</li>
+          <li>Empezaste otros devocionales y no los pudiste sostener.</li>
+          <li>Sentís que cuidás a todos y casi no tenés tiempo para vos.</li>
+          <li>Preferís leer en el celular, a la mañana o antes de dormir.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>No es para vos si…</h3>
+        <ul>
+          <li>Buscás un tratado teológico o un curso de horas.</li>
+          <li>Esperás reemplazar un tratamiento psicológico o médico.</li>
+          <li>No querés dedicar ni unos minutos por día.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap narrow">
+    <div class="guar">
+      <h2 style="margin:0">30 días de garantía, sin preguntas</h2>
+      <p>Leé el libro y escuchá los audios durante 30 días. Si sentís que no es para vos, escribinos y te devolvemos el 100% de tu dinero, sin formularios ni explicaciones. Y los bonos te los quedás igual. El riesgo lo asumimos nosotros.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>No tengo tiempo. ¿Cómo lo voy a leer todos los días?</summary><p>Cada lectura es corta, pensada para unos pocos minutos. Los audios duran 3 minutos y los podés escuchar mientras te lavás los dientes o te acostás.</p></details>
+    <details><summary>Ya compré otros libros parecidos y no los usé.</summary><p>Por eso incluimos el plan “Retomá sin culpa” y el calendario. Si te salteás días, no hay nada que recuperar: abrís la lectura de hoy y seguís.</p></details>
+    <details><summary>No sé si soy lo suficientemente religiosa. ¿Es para mí?</summary><p>Sí. Si querés acercarte a Dios y no sabés por dónde empezar, cada página te acompaña con una reflexión simple y una cita de la Biblia. Y tenés 30 días de garantía para probarlo.</p></details>
+    <details><summary>¿Cómo lo recibo?</summary><p>Apenas hacés el pago, te llega al email el enlace de descarga con el libro en PDF y EPUB, los audios y los calendarios. Lo podés leer en el celular, la tablet o la compu.</p></details>
+    <details><summary>¿Reemplaza una terapia?</summary><p>No. Es un acompañamiento diario de fe y reflexión. Si estás atravesando un momento muy difícil, te recomendamos consultar también con un profesional.</p></details>
+    <p class="center" style="margin-top:34px"><a class="btn" data-buy href="https://pay.hotmart.com/L108689367T" target="_blank" rel="noopener">Quiero mis Minutos de Luz por $12.997</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>Minutos de Luz 2027. Los contenidos son de acompañamiento espiritual y no reemplazan la atención médica o psicológica.</p>
+  <p>Pago seguro. Descarga inmediata.</p>
+  <p>¿Dudas? Escribinos por <a href="https://wa.me/5492983527029?text=Hola%21%20Quiero%20info%20sobre%20Minutos%20de%20Luz%202027" target="_blank" rel="noopener">WhatsApp al +54 9 2983 52-7029</a>.</p>
+</footer>
+
+<a class="wa" href="https://wa.me/5492983527029?text=Hola%21%20Quiero%20info%20sobre%20Minutos%20de%20Luz%202027" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.76 4.88-1.28A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.9.76.78-2.83-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.86 2.06 4.8 4.8 0 0 0 1 2.56 11 11 0 0 0 4.22 3.73c1.57.68 2.18.74 2.97.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.15-1.18-.07-.1-.23-.16-.48-.29z"/></svg><span>WhatsApp</span></a>
+
+<div class="sticky">
+  <span>Lanzamiento<br><b>$12.997</b> · US$ 9</span>
+  <a class="btn" data-buy href="https://pay.hotmart.com/L108689367T" target="_blank" rel="noopener">Quiero mi libro</a>
+</div>
+
+<script>
+// Los botones de compra llevan al pago de Hotmart.
+var CHECKOUT = "https://pay.hotmart.com/L108689367T";
+document.querySelectorAll("[data-buy]").forEach(function(a){a.href=CHECKOUT;a.target="_blank";a.rel="noopener";});
+
+// 31/12/2026 23:59:59 hora de Argentina (UTC-3), igual para visitantes de cualquier país
+var END = Date.UTC(2027, 0, 1, 2, 59, 59);
+function pad(n){return n<10?"0"+n:""+n;}
+function tick(){
+  var t = Math.max(0, END - Date.now());
+  var s = Math.floor(t/1000);
+  document.getElementById("d").textContent = Math.floor(s/86400);
+  document.getElementById("h").textContent = pad(Math.floor(s%86400/3600));
+  document.getElementById("m").textContent = pad(Math.floor(s%3600/60));
+  document.getElementById("s").textContent = pad(s%60);
+  document.getElementById("tb-d").textContent = Math.floor(s/86400);
+  document.getElementById("tb-h").textContent = pad(Math.floor(s%86400/3600));
+  document.getElementById("tb-m").textContent = pad(Math.floor(s%3600/60));
+  document.getElementById("tb-s").textContent = pad(s%60);
+  if (t === 0) {
+    document.getElementById("tb-msg").textContent = "Terminó el precio de lanzamiento.";
+    document.getElementById("tb-cd").style.display = "none";
+  }
+}
+tick(); setInterval(tick, 1000);
+</script>
+
+<script>
+document.querySelectorAll('[data-buy]').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    if (typeof fbq !== 'undefined') {
+      fbq('track', 'Lead', {content_name: 'Minutos de Luz 2027', value: 12997, currency: 'ARS'});
+    }
+  });
+});
+</script>
+
+</body>
+</html>
